@@ -1,0 +1,21 @@
+{
+  "default_branch": "main",
+  "branches": [
+    "feat/832-typed-api-client",
+    "fix/branch-protection-main",
+    "main",
+    "origin"
+  ],
+  "parent": {
+    "feat/832-typed-api-client": "main",
+    "fix/branch-protection-main": "main",
+    "main": null,
+    "origin": "main"
+  },
+  "order": [
+    "main",
+    "feat/832-typed-api-client",
+    "fix/branch-protection-main",
+    "origin"
+  ]
+}
